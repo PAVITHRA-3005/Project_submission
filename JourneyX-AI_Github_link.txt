@@ -1,1 +1,8 @@
-https://github.com/PAVITHRA-3005/JourneyX-AI.git
+JourneyX AI - GitHub Repository (Source Code):
+https://github.com/PAVITHRA-3005/JourneyX-AI
+
+JourneyX AI - Submission Deliverables Repository:
+https://github.com/PAVITHRA-3005/Project_submission
+
+Direct ZIP Download (Source Code):
+https://github.com/PAVITHRA-3005/JourneyX-AI/archive/refs/heads/main.zip
